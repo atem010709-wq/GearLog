@@ -59,7 +59,7 @@
 
 ### 1. Клонирование репозитория
 ```bash
-git clone https://github.com/develmd/gearlog/gear  log.git
+git clone https://github.com/develmd/gearlog/gearlog.git
 cd gear-log
 ```
 
